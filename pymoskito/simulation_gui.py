@@ -6,7 +6,7 @@ import numpy as np
 import os
 import pickle
 import time
-import pkg_resources
+from importlib.metadata import version
 import webbrowser
 import yaml
 from operator import itemgetter
@@ -102,8 +102,7 @@ class SimulationGui(QMainWindow):
 
         QCoreApplication.setOrganizationName("RST")
         QCoreApplication.setOrganizationDomain("https://tu-dresden.de/rst")
-        QCoreApplication.setApplicationVersion(
-            pkg_resources.require("PyMoskito")[0].version)
+        QCoreApplication.setApplicationVersion(version("pymoskito"))
         QCoreApplication.setApplicationName(globals()["__package__"])
 
         # load settings
