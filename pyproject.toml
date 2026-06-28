@@ -1,0 +1,15 @@
+# wip starting the conversion to uv / or atleast provide working example at the
+# current uv setup (no pyqt5 errors on windows etc ) 
+
+
+[project]
+name = "PyMoskito"
+version = "0.4.1"
+description = "PyMoskito stands for Python based modular simulation & postprocessing kickass toolbox and is Free software (GPLv3)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "setuptools>=80.7.1",
+    "wheel>=0.45.1",
+]
+
